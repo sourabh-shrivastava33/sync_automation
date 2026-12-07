@@ -10,6 +10,7 @@ const SMTP_PORT = process.env.SMTP_PORT || "587";
 const SMTP_USER = process.env.SMTP_USER || "";
 const SMTP_PASS = process.env.SMTP_PASS || "";
 const SMTP_FROM = process.env.SMTP_FROM || process.env.FROM_EMAIL || "";
+const CONTACT_TO_EMAIL = process.env.CONTACT_TO_EMAIL || SMTP_FROM;
 
 export async function POST(req: Request) {
   try {
@@ -64,7 +65,7 @@ export async function POST(req: Request) {
 
     const mailOptions = {
       from: `Sync Automations <${SMTP_FROM}>`,
-      to: "sourabhshrivastava3011@gmail.com",
+      to: CONTACT_TO_EMAIL,
       replyTo: email,
       subject: "New Revenue Audit Request — Sync Automations",
       text: `Name: ${name}
