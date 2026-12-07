@@ -2,6 +2,7 @@
   "extends": "@sync-automations/config/tsconfig.json",
   "compilerOptions": {
     "baseUrl": ".",
+    "jsx": "react-jsx",
     "paths": {
       "@/*": ["./*"]
     }

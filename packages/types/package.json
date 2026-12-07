@@ -5,10 +5,10 @@
   "main": "index.ts",
   "types": "index.ts",
   "dependencies": {
-    "zod": "^3.22.4"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
-    "typescript": "^5.4.2",
-    "@sync-automations/config": "workspace:*"
+    "@sync-automations/config": "workspace:*",
+    "typescript": "^5.9.3"
   }
 }
